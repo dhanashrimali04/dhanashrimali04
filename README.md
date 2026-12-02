@@ -91,7 +91,7 @@ I'm always open to connecting with developers, recruiters and tech enthusiasts.
   <a href="https://github.com/dhanashrimali04">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="linkedin.com/in/dhanashri-mali-2499222b4">
+  <a href="linkedin.com/in/dhanashri-mali-2499222b4/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
